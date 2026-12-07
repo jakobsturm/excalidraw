@@ -4,13 +4,14 @@ import { KEYS } from "@excalidraw/common";
 
 import {
   applyTextStyle,
-  CaptureUpdateAction,
   getInheritedStyle,
   isTextElement,
   isTextStyleFlagActive,
   newElementWith,
   updateTextStyle,
 } from "@excalidraw/element";
+
+import { CaptureUpdateAction } from "@excalidraw/history";
 
 import type { TextStyleFlag, TextStyleUpdate } from "@excalidraw/element";
 
